@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Windows / macOS 客户端配置教程：订阅导入与规则分流步骤 | 机场节点知识库</title>
+  <meta name="description" content="面向新手的桌面端客户端配置教程，按步演示订阅链接导入、规则模式开启、节点延迟测速及常见问题处理。" />
+  <link rel="canonical" href="https://jichangtui.top/jiaocheng/clash-mihomo-windows-macos-setup.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="../index.html">
+        <img src="../favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+
+      <a class="sidebar-search-link" href="../search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="../index.html"><span>首页概览</span></a></li>
+        <li><a href="../tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="../zhishiku/index.html"><span>知识库词条</span></a></li>
+        <li><a href="../jiaocheng/index.html" aria-current="page"><span>使用教程</span></a></li>
+        <li><a href="../blog/index.html"><span>博客文章</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="../about/index.html"><span>关于本站</span></a></li>
+        <li><a href="../contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="../privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="../sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">使用教程 · jichangtui.top</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="../tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="../paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="index.html">使用教程</a></li>
+          <li><span aria-current="page">Windows / macOS 客户端入门教程</span></li>
+        </ol>
+      </nav>
+
+      <div class="layout-with-sidebar">
+        <div>
+          <article class="article-shell">
+            <header class="article-header">
+              <div class="card-meta"><a class="badge badge-primary" href="index.html">使用教程</a><span class="badge badge-neutral">桌面端教程</span></div>
+              <h1>Windows / macOS 客户端导入订阅与规则分流入门教程</h1>
+              <p class="article-summary">面向新手的桌面端客户端配置教程，按步演示订阅链接导入、规则模式开启、节点延迟测速及常见问题处理。</p>
+              <div class="article-meta-bar">
+                <span>发布：<time datetime="2026-11-18">2026-11-18</time></span>
+                <span>更新：<time datetime="2026-12-21">2026-12-21</time></span>
+              </div>
+            </header>
+
+            <figure class="article-figure">
+              <img src="../images/client-subscription-workflow.svg" alt="客户端订阅导入与规则分流四步操作流程图" width="760" height="300" />
+              <figcaption>桌面端客户端从复制订阅到正常使用的四步标准流程。</figcaption>
+            </figure>
+
+            <div class="info-panel">
+              <h2>教程概览</h2>
+              <dl class="kv-grid">
+                <div><dt>适用平台</dt><dd>Windows / macOS</dd></div>
+                <div><dt>操作难度</dt><dd>入门</dd></div>
+                <div><dt>预计耗时</dt><dd>约 5 分钟</dd></div>
+              </dl>
+            </div>
+
+            <div class="prose">
+              <h2 id="t1">第一步：导入订阅链接</h2>
+              <ol>
+                <li>在服务商面板复制 <strong>Clash / Mihomo 格式订阅链接</strong>（概念见 <a href="../zhishiku/what-is-airport-node-and-subscription.html">基础术语汇总</a>）。</li>
+                <li>打开客户端，进入左侧 <strong>配置（Profiles）</strong> 页面，粘贴订阅链接并点击导入。</li>
+                <li>点击选中刚生成的配置文件使其生效。</li>
+              </ol>
+
+              <h2 id="t2">第二步：选择规则模式（Rule）</h2>
+              <p>进入 <strong>代理（Proxies）</strong> 页面，确认顶部模式为 <strong>规则（Rule）</strong>，确保国内网站直连、海外流量自动走节点。</p>
+
+              <h2 id="t3">第三步：延迟测试与开启系统代理</h2>
+              <p>点击节点分组的延迟测试图标，选择延迟较低的香港、日本或新加坡节点，随后在设置页打开 <strong>系统代理（System Proxy）</strong> 开关即可。</p>
+
+              <h2 id="t4">常见异常速查</h2>
+              <p>若导入失败或全部超时，请对照 <a href="../zhishiku/subscription-update-failed-troubleshooting.html">订阅链接无法更新与节点超时排查清单</a> 逐项处理；手机端配置见 <a href="mobile-ios-android-subscription-guide.html">移动端配置指南</a>。</p>
+            </div>
+          
+
+<!-- INTERLINK-START -->
+            <nav class="pager-cards" aria-label="上下篇连续阅读">
+              <a class="pager-card is-prev" href="dual-subscription-fallback-setup.html">
+                <span class="pager-card-label">← 上一篇</span>
+                <span class="pager-card-title">双订阅容灾与 Fallback 自动故障转移配置实战</span>
+              </a>
+              <a class="pager-card is-next" href="mobile-ios-android-subscription-guide.html">
+                <span class="pager-card-label">下一篇 →</span>
+                <span class="pager-card-title">移动端（iOS / Android）订阅配置与省电分流设置说明</span>
+              </a>
+            </nav>
+
+            <section class="related-hub" aria-label="站内延伸阅读与热门内链">
+              <h2 class="related-hub-title">相关推荐与站内延伸阅读</h2>
+              <div class="related-hub-grid">
+                <a class="related-link-item" href="../ceping/breezenet-review.html"><span class="related-link-tag">品牌测评</span><span>#1 微风网络 Breezenet（¥8/月 · 200GB）</span></a>
+                <a class="related-link-item" href="../paihang/index.html"><span class="related-link-tag">机场排行</span><span>2026 全部 16 家机场横向排行对比表</span></a>
+                <a class="related-link-item" href="../zhishiku/what-is-airport-node-and-subscription.html"><span class="related-link-tag">知识库</span><span>什么是机场节点与订阅链接？新手必读基础术语汇总</span></a>
+                <a class="related-link-item" href="../blog/budget-under-10-yuan-guide.html"><span class="related-link-tag">博客延伸</span><span>10 元以内高性价比机场推荐怎么选？低预算月付避坑要点</span></a>
+              </div>
+            </section>
+            <!-- INTERLINK-END -->
+          </article>
+        </div>
+
+        <aside class="sidebar-stack sidebar-sticky">
+          <div class="sidebar-box">
+            <h2>本文目录</h2>
+            <ul class="toc-list">
+              <li><a href="#t1">第一步：导入订阅链接</a></li>
+              <li><a href="#t2">第二步：选择规则模式</a></li>
+              <li><a href="#t3">第三步：测速与开启代理</a></li>
+              <li><a href="#t4">常见异常速查</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="../index.html">首页</a>
+            <a href="../about/index.html">关于本站</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../search/index.html">站内搜索</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

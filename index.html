@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>机场推荐与节点方案知识库 - 方案比较、实测记录与使用教程 | 机场节点知识库</title>
+  <meta name="description" content="机场节点知识库（jichangtui.top）系统整理机场推荐选购思路、节点线路比较、客户端使用教程、协议基础知识与实测记录，帮助读者清晰理解并选择适合的方案。" />
+  <link rel="canonical" href="https://jichangtui.top/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="机场节点知识库" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="机场推荐与节点方案知识库 - 方案比较、实测记录与使用教程 | 机场节点知识库" />
+  <meta property="og:description" content="机场节点知识库（jichangtui.top）系统整理机场推荐选购思路、节点线路比较、客户端使用教程、协议基础知识与实测记录。" />
+  <meta property="og:url" content="https://jichangtui.top/" />
+  <meta property="og:image" content="https://jichangtui.top/images/og-jichangtui-cover.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "机场节点知识库",
+    "alternateName": "jichangtui.top",
+    "url": "https://jichangtui.top/",
+    "description": "面向普通读者的机场推荐、节点方案比较、客户端使用教程与协议知识库。",
+    "inLanguage": "zh-CN",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://jichangtui.top/search/index.html?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "机场节点知识库（jichangtui.top）主要提供哪些内容？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "本站围绕「机场推荐」核心主题，系统整理按场景与预算划分的选购思路、横向对比排行、标准化测评报告、线路与协议基础知识词条，以及多平台客户端配置教程。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "普通新手应该按什么顺序阅读本站内容？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "建议先浏览知识库中的基础术语与线路差异，再结合机场推荐指南和机场排行对比表挑选适合月付体验的方案，最后按照使用教程完成客户端导入与规则分流。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="index.html">
+        <img src="favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+
+      <a class="sidebar-search-link" href="search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="index.html" aria-current="page"><span>首页概览</span><span>→</span></a></li>
+        <li><a href="tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="zhishiku/index.html"><span>知识库词条</span></a></li>
+        <li><a href="jiaocheng/index.html"><span>使用教程</span></a></li>
+        <li><a href="blog/index.html"><span>博客文章</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="about/index.html"><span>关于本站</span></a></li>
+        <li><a href="contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">机场节点知识库 · 文档导航视图</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <section class="hero-editorial" aria-labelledby="home-hero-title">
+          <span class="hero-kicker">KNOWLEDGE BASE · JICHANGTUI.TOP</span>
+          <h1 id="home-hero-title">理性、清晰的机场推荐与节点方案知识库</h1>
+          <p>
+            放弃繁杂广告与模糊口号。本站采用文档型知识结构，面向普通读者系统整理机场推荐选购思路、线路与协议科普、多平台客户端配置教程及标准化实测档案。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-amber" href="tuijian/index.html">浏览机场推荐指南 →</a>
+            <a class="btn btn-ghost-dark" href="paihang/index.html">查看机场排行总表</a>
+            <a class="btn btn-ghost-dark" href="zhishiku/index.html">从零读懂知识库</a>
+          </div>
+
+          <div class="hero-stats" aria-label="站点内容概览">
+            <div>
+              <div class="hero-stat-val">16 家精选</div>
+              <div class="hero-stat-label">完整核验起步价格、月流量与专属福利</div>
+            </div>
+            <div>
+              <div class="hero-stat-val">100 篇文章</div>
+              <div class="hero-stat-label">选购、线路、协议、AI 流媒体与安全避坑</div>
+            </div>
+            <div>
+              <div class="hero-stat-val">30 篇教程</div>
+              <div class="hero-stat-label">覆盖 Windows / macOS / iOS / Android / Linux</div>
+            </div>
+            <div>
+              <div class="hero-stat-val">零依赖秒开</div>
+              <div class="hero-stat-label">纯 HTML + 原生 CSS，本地与线上一致</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-block" aria-labelledby="bento-heading">
+          <div class="section-heading">
+            <div>
+              <h2 id="bento-heading">栏目索引目录</h2>
+              <p>按阅读路径从左至右划分，先理解参数，再横向对比并完成配置。</p>
+            </div>
+            <a href="search/index.html">全文站内检索 →</a>
+          </div>
+
+          <div class="grid-3">
+            <article class="bento-tile">
+              <div class="bento-top"><span class="bento-num">01</span><span class="badge badge-primary">核心专题</span></div>
+              <h3><a href="tuijian/index.html">机场推荐</a></h3>
+              <p>按预算区间、日常办公、流媒体观影与低频备用场景整理的选购思路与候选方案。</p>
+              <a href="tuijian/index.html" style="font-size:0.86rem;font-weight:600;">进入推荐指南 →</a>
+            </article>
+
+            <article class="bento-tile">
+              <div class="bento-top"><span class="bento-num">02</span><span class="badge badge-amber">横向对比</span></div>
+              <h3><a href="paihang/index.html">机场排行</a></h3>
+              <p>按线路类型、协议支持、起步价格、设备限制与运营状态整理的综合参考榜单。</p>
+              <a href="paihang/index.html" style="font-size:0.86rem;font-weight:600;">查看排行对比 →</a>
+            </article>
+
+            <article class="bento-tile">
+              <div class="bento-top"><span class="bento-num">03</span><span class="badge badge-neutral">统一实测</span></div>
+              <h3><a href="ceping/index.html">机场测评</a></h3>
+              <p>记录晚高峰延迟抖动、单/多线程吞吐、流媒体解锁与套餐透明度边界。</p>
+              <a href="ceping/index.html" style="font-size:0.86rem;font-weight:600;">阅读测评报告 →</a>
+            </article>
+
+            <article class="bento-tile">
+              <div class="bento-top"><span class="bento-num">04</span><span class="badge badge-neutral">四大主题</span></div>
+              <h3><a href="zhishiku/index.html">知识库</a></h3>
+              <p>用通俗语言拆解直连/中转/专线区别、传输协议、订阅倍率与故障排查清单。</p>
+              <a href="zhishiku/index.html" style="font-size:0.86rem;font-weight:600;">查阅知识词条 →</a>
+            </article>
+
+            <article class="bento-tile">
+              <div class="bento-top"><span class="bento-num">05</span><span class="badge badge-neutral">30 篇教程</span></div>
+              <h3><a href="jiaocheng/index.html">使用教程</a></h3>
+              <p>桌面端与移动端客户端下载、订阅链接导入、Rule 分流模式与省电设置。</p>
+              <a href="jiaocheng/index.html" style="font-size:0.86rem;font-weight:600;">查看配置教程 →</a>
+            </article>
+
+            <article class="bento-tile">
+              <div class="bento-top"><span class="bento-num">06</span><span class="badge badge-neutral">100 篇文章</span></div>
+              <h3><a href="blog/index.html">博客文章</a></h3>
+              <p>月付与年付权衡策略、宣传参数避坑清单、双订阅容灾方法与站点维护记录。</p>
+              <a href="blog/index.html" style="font-size:0.86rem;font-weight:600;">浏览博客专栏 →</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block" aria-labelledby="matrix-heading">
+          <div class="section-heading">
+            <div>
+              <h2 id="matrix-heading">2026 精选机场推荐与参数速览（全量 16 家）</h2>
+              <p>按排名顺序展示最新起步价格、月度流量与专属权益，点击「前往官网」可直达对应服务商。</p>
+            </div>
+            <a href="paihang/index.html">按分类筛选排行 →</a>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>排名</th>
+                  <th>品牌名称</th>
+                  <th>线路架构</th>
+                  <th>起步价格</th>
+                  <th>入门流量</th>
+                  <th>单GB均价</th>
+                  <th>官网直达</th>
+                  <th>详细测评</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>#1</strong></td>
+                  <td><a href="ceping/breezenet-review.html"><strong>微风网络 Breezenet</strong></a></td>
+                  <td>IEPL / IPLC 专线</td>
+                  <td><strong>¥8</strong> / 月起</td>
+                  <td>200 GB/月</td>
+                  <td>¥0.040</td>
+                  <td><a class="topbar-pill" href="https://edp01.breezenetaff.com/#/?code=1mga8y72" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/breezenet-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#2</strong></td>
+                  <td><a href="ceping/muguang-review.html"><strong>暮光网络</strong></a></td>
+                  <td>专线节点</td>
+                  <td><strong>¥20</strong> / 月起</td>
+                  <td>120 GB/月</td>
+                  <td>¥0.167</td>
+                  <td><a class="topbar-pill" href="https://varnexa.twilightaff.com/#/?code=tQO83C5g" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/muguang-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#3</strong></td>
+                  <td><a href="ceping/feimaoyun-review.html"><strong>飞猫云</strong></a></td>
+                  <td>IEPL / IPLC / 优质中转</td>
+                  <td><strong>¥7</strong> / 月起</td>
+                  <td>150 GB/月</td>
+                  <td>¥0.047</td>
+                  <td><a class="topbar-pill" href="https://flycat1.flycatvipaff.cc/#/?code=r96Sz9ZK" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/feimaoyun-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#4</strong></td>
+                  <td><a href="ceping/dalaoyun-review.html"><strong>大佬云</strong></a></td>
+                  <td>优质骨干中转 / 专线</td>
+                  <td><strong>¥18</strong> / 月起</td>
+                  <td>180 GB/月</td>
+                  <td>¥0.100</td>
+                  <td><a class="topbar-pill" href="https://a01vipaff.dalaoyunaff.com/#/?code=brlxQ1af" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/dalaoyun-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#5</strong></td>
+                  <td><a href="ceping/wuyou-review.html"><strong>无忧</strong></a></td>
+                  <td>IPLC 专线</td>
+                  <td><strong>¥19</strong> / 月起</td>
+                  <td>100 GB/月</td>
+                  <td>¥0.190</td>
+                  <td><a class="topbar-pill" href="https://wep01.worryfreeaff.com/#/?code=wAcuD6Dw" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/wuyou-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#6</strong></td>
+                  <td><a href="ceping/lingmao-review.html"><strong>灵猫</strong></a></td>
+                  <td>IPLC 专线</td>
+                  <td><strong>¥25</strong> / 月起</td>
+                  <td>150 GB/月</td>
+                  <td>¥0.167</td>
+                  <td><a class="topbar-pill" href="https://vip02.civetaff.com/#/?code=Jw1OIR5I" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/lingmao-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#7</strong></td>
+                  <td><a href="ceping/flashleap-review.html"><strong>闪跃 FlashLeap</strong></a></td>
+                  <td>IPLC 纯专线</td>
+                  <td><strong>¥24</strong> / 月起</td>
+                  <td>150 GB/月</td>
+                  <td>¥0.160</td>
+                  <td><a class="topbar-pill" href="https://vip02.flashleapaff.com/#/?code=wYo6GpZC" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/flashleap-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#8</strong></td>
+                  <td><a href="ceping/firefly-review.html"><strong>萤火虫（Firefly）</strong></a></td>
+                  <td>优质线路</td>
+                  <td><strong>¥8</strong> / 月起</td>
+                  <td>60 GB/月</td>
+                  <td>¥0.133</td>
+                  <td><a class="topbar-pill" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/firefly-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#9</strong></td>
+                  <td><a href="ceping/kuajie-review.html"><strong>跨界</strong></a></td>
+                  <td>全专线架构</td>
+                  <td><strong>¥20</strong> / 月起</td>
+                  <td>120 GB/月</td>
+                  <td>¥0.167</td>
+                  <td><a class="topbar-pill" href="https://vip02.kuajieaff.com/#/?code=8tTva6AB" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/kuajie-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#10</strong></td>
+                  <td><a href="ceping/yinxingren-review.html"><strong>隐形人</strong></a></td>
+                  <td>IEPL 纯专线</td>
+                  <td><strong>¥24</strong> / 月起</td>
+                  <td>144 GB/月</td>
+                  <td>¥0.167</td>
+                  <td><a class="topbar-pill" href="https://varnexa.invisibleaff.com/#/?code=Zhd88vaO" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/yinxingren-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#11</strong></td>
+                  <td><a href="ceping/feiv-review.html"><strong>飞V</strong></a></td>
+                  <td>优化线路 / 不限时</td>
+                  <td><strong>¥4.9</strong> / 月起</td>
+                  <td>100 GB/月</td>
+                  <td>¥0.049</td>
+                  <td><a class="topbar-pill" href="https://varnexa.flyvaff.com/#/?code=Bb72pZni" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/feiv-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#12</strong></td>
+                  <td><a href="ceping/laddercloud-review.html"><strong>梯子云 LadderCloud</strong></a></td>
+                  <td>优化中转 / 专线</td>
+                  <td><strong>¥25</strong> / 月起</td>
+                  <td>125 GB/月</td>
+                  <td>¥0.200</td>
+                  <td><a class="topbar-pill" href="https://varnexa.ladderaff.com/#/?code=zaOxX1uT" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/laddercloud-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#13</strong></td>
+                  <td><a href="ceping/wavenet-review.html"><strong>浪网 WaveNet</strong></a></td>
+                  <td>自研客户端优化线路</td>
+                  <td><strong>¥30</strong> / 月起</td>
+                  <td>150 GB/月</td>
+                  <td>¥0.200</td>
+                  <td><a class="topbar-pill" href="https://varnexa.wavenetaff.com/#/?code=fkEQRDHJ" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/wavenet-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#14</strong></td>
+                  <td><a href="ceping/lingdong-review.html"><strong>灵动云</strong></a></td>
+                  <td>优化节点</td>
+                  <td><strong>¥20</strong> / 月起</td>
+                  <td>100 GB/月</td>
+                  <td>¥0.200</td>
+                  <td><a class="topbar-pill" href="https://varnexa.lingdongaff.com/#/?code=DlIjy5oT" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/lingdong-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#15</strong></td>
+                  <td><a href="ceping/quanqiuyun-review.html"><strong>全球云</strong></a></td>
+                  <td>中转优化</td>
+                  <td><strong>¥20</strong> / 月起</td>
+                  <td>120 GB/月</td>
+                  <td>¥0.167</td>
+                  <td><a class="topbar-pill" href="https://sswdh.gcvipaff.com/#/?code=GXGAfTDF" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/quanqiuyun-review.html">详细测评</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#16</strong></td>
+                  <td><a href="ceping/tiaotiaoyu-review.html"><strong>跳跳鱼加速器</strong></a></td>
+                  <td>不限流量（单设备）</td>
+                  <td><strong>永久 6 折</strong></td>
+                  <td>不限流量</td>
+                  <td>签到30分/天</td>
+                  <td><a class="topbar-pill" href="https://www.ttyjsq.com/?code=XCPE7CZT" target="_blank" rel="noopener noreferrer nofollow">前往官网</a></td>
+                  <td><a class="review-pill" href="ceping/tiaotiaoyu-review.html">详细测评</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin:0.85rem 0 0;font-size:0.9rem;color:var(--text-muted);">
+            想按「稳定办公 / 高性价比 / 流媒体与多端 / 低价与备用」快速筛选？前往 <a href="paihang/index.html"><strong>机场排行筛选视图 →</strong></a> 或 <a href="tuijian/index.html"><strong>机场推荐卡片视图 →</strong></a>
+          </p>
+        </section>
+
+        <section class="section-block" aria-labelledby="feed-heading">
+          <div class="section-heading">
+            <div>
+              <h2 id="feed-heading">精选文档与近期更新</h2>
+              <p>按最近更新日期排列，点击标题直接进入完整阅读页。</p>
+            </div>
+            <a href="blog/index.html">全部更新归档 →</a>
+          </div>
+
+          <div class="feed-list">
+            <article class="feed-row">
+              <div><span class="badge badge-amber">专属福利</span></div>
+              <div>
+                <h3 class="feed-title"><a href="ceping/tiaotiaoyu-review.html">跳跳鱼加速器：不限流量上限、本站注册永久 6 折与每日签到领时长</a></h3>
+                <p class="feed-desc">不限制流量上限，新购续费永久 6 折，每日签到领 30 分钟，邀请双方各得 1 天 VIP 及 1/3 购卡返时累计。</p>
+              </div>
+              <time class="feed-date" datetime="2026-12-23">2026-12-23</time>
+            </article>
+            <article class="feed-row">
+              <div><span class="badge badge-primary">使用教程</span></div>
+              <div>
+                <h3 class="feed-title"><a href="jiaocheng/clash-mihomo-windows-macos-setup.html">Windows / macOS 客户端导入订阅与规则分流入门教程</a></h3>
+                <p class="feed-desc">面向新手的四步标准配置流程：复制订阅、拉取配置、开启 Rule 模式与测速选点。</p>
+              </div>
+              <time class="feed-date" datetime="2026-12-21">2026-12-21</time>
+            </article>
+
+            <article class="feed-row">
+              <div><span class="badge badge-amber">机场推荐</span></div>
+              <div>
+                <h3 class="feed-title"><a href="tuijian/2026-jichang-tuijian-guide.html">2026 机场推荐选购指南：按预算、线路与使用场景筛选合适方案</a></h3>
+                <p class="feed-desc">从使用场景、线路类型、计费倍率与设备限制四个维度梳理筛选框架。</p>
+              </div>
+              <time class="feed-date" datetime="2026-12-20">2026-12-20</time>
+            </article>
+
+            <article class="feed-row">
+              <div><span class="badge badge-primary">机场测评</span></div>
+              <div>
+                <h3 class="feed-title"><a href="ceping/yinxingren-review.html">隐形人实测记录：IEPL 纯专线 144GB 套餐与晚高峰表现</a></h3>
+                <p class="feed-desc">¥24/月起 144GB 月流量，主打企业级 IEPL 纯专线架构，适合办公与 AI 重度用户。</p>
+              </div>
+              <time class="feed-date" datetime="2026-12-23">2026-12-23</time>
+            </article>
+
+            <article class="feed-row">
+              <div><span class="badge badge-neutral">知识库</span></div>
+              <div>
+                <h3 class="feed-title"><a href="zhishiku/direct-relay-iplc-iepl-differences.html">直连、公网中转与 IPLC/IEPL 专线有什么区别？线路架构图解</a></h3>
+                <p class="feed-desc">图解三类主流线路的数据路径、成本带与晚高峰抗抖动差异。</p>
+              </div>
+              <time class="feed-date" datetime="2026-12-19">2026-12-19</time>
+            </article>
+
+            <article class="feed-row">
+              <div><span class="badge badge-amber">机场推荐</span></div>
+              <div>
+                <h3 class="feed-title"><a href="tuijian/high-value-jichang-tuijian.html">高性价比机场推荐思路：如何判断月付套餐、倍率与长期可用性</a></h3>
+                <p class="feed-desc">教你换算有效流量与单价，避开低价高倍率陷阱。</p>
+              </div>
+              <time class="feed-date" datetime="2026-12-18">2026-12-18</time>
+            </article>
+
+            <article class="feed-row">
+              <div><span class="badge badge-neutral">知识库</span></div>
+              <div>
+                <h3 class="feed-title"><a href="zhishiku/subscription-update-failed-troubleshooting.html">订阅链接无法更新与节点超时排查清单</a></h3>
+                <p class="feed-desc">系统时间、旧代理冲突、内核版本与 DNS 设置 5 步快速定位。</p>
+              </div>
+              <time class="feed-date" datetime="2026-12-17">2026-12-17</time>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="faq-heading">
+          <h2 id="faq-heading" style="font-family:var(--font-serif);margin:0 0 0.75rem;font-size:1.3rem;">常见问题（FAQ）</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>机场节点知识库（jichangtui.top）主要提供哪些内容？</summary>
+              <p>本站围绕「机场推荐」核心主题，系统整理按场景与预算划分的选购思路、横向对比排行、标准化测评报告、线路与协议基础知识词条，以及多平台客户端配置教程。</p>
+            </details>
+            <details class="faq-item">
+              <summary>普通新手应该按什么顺序阅读本站内容？</summary>
+              <p>建议先浏览 <a href="zhishiku/index.html">知识库</a> 中的基础术语与线路差异，再结合 <a href="tuijian/index.html">机场推荐</a> 与 <a href="paihang/index.html">机场排行</a> 选择月付体验，最后按 <a href="jiaocheng/index.html">使用教程</a> 完成配置。</p>
+            </details>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="about/index.html">关于本站</a>
+            <a href="contact/index.html">联系我们</a>
+            <a href="privacy/index.html">隐私说明</a>
+            <a href="search/index.html">站内搜索</a>
+            <a href="sitemap.xml">站点地图</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

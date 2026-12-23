@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>直连、公网中转与 IPLC/IEPL 专线区别解析 - 节点线路知识库 | 机场节点知识库</title>
+  <meta name="description" content="清晰拆解直连线路、国内公网中转以及 IPLC/IEPL 内网专线的工作路径、成本差异与晚高峰表现，帮助你按需选择节点方案。" />
+  <link rel="canonical" href="https://jichangtui.top/zhishiku/direct-relay-iplc-iepl-differences.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="../index.html">
+        <img src="../favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+
+      <a class="sidebar-search-link" href="../search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="../index.html"><span>首页概览</span></a></li>
+        <li><a href="../tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="../zhishiku/index.html" aria-current="page"><span>知识库词条</span></a></li>
+        <li><a href="../jiaocheng/index.html"><span>使用教程</span></a></li>
+        <li><a href="../blog/index.html"><span>博客文章</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="../about/index.html"><span>关于本站</span></a></li>
+        <li><a href="../contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="../privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="../sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">知识库 · jichangtui.top</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="../tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="../paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="index.html">知识库</a></li>
+          <li><span aria-current="page">直连、公网中转与 IPLC/IEPL 专线区别</span></li>
+        </ol>
+      </nav>
+
+      <article class="article-shell">
+        <header class="article-header">
+          <div class="card-meta"><a class="badge badge-primary" href="index.html">知识库</a><span class="badge badge-neutral">线路与架构</span></div>
+          <h1>直连、公网中转与 IPLC/IEPL 专线有什么区别？线路架构图解</h1>
+          <p class="article-summary">清晰拆解直连线路、国内公网中转以及 IPLC/IEPL 内网专线的工作路径、成本差异与晚高峰表现。</p>
+          <div class="article-meta-bar">
+            <span>发布：<time datetime="2026-10-28">2026-10-28</time></span>
+            <span>更新：<time datetime="2026-12-19">2026-12-19</time></span>
+          </div>
+        </header>
+
+        <figure class="article-figure">
+          <img src="../images/line-architecture-comparison.svg" alt="直连、公网中转与 IPLC/IEPL 专线三种节点线路架构对比示意图" width="760" height="360" />
+          <figcaption>三种主流线路的数据路径与成本稳定性特征对比。</figcaption>
+        </figure>
+
+        <div class="prose">
+          <h2>一、直连线路（Direct）</h2>
+          <p>本地宽带直接通过国际公网连接海外落地服务器。成本最低，但完全依赖本地运营商的国际出口质量，晚高峰容易出现延迟飙升或丢包。</p>
+          <h2>二、国内公网中转（Relay）</h2>
+          <p>本地流量先接入国内多线 BGP 入口机，再转发至海外落地节点。跨运营商体验明显改善，兼顾速度与价格，是目前高性价比机场的主流架构。参考：<a href="../ceping/feimaoyun-review.html">飞猫云实测记录</a>。</p>
+          <h2>三、IPLC / IEPL 内网专线</h2>
+          <p>入口到海外落地段走运营商点对点内网专线隧道，不经过拥堵的普通国际公网出口。晚高峰延迟低且抖动极小，适合远程办公与高频开发，参考：<a href="../ceping/yinxingren-review.html">隐形人实测记录</a> 与 <a href="../ceping/dalaoyun-review.html">大佬云实测记录</a>。</p>
+          <p>延伸阅读：<a href="mainstream-protocols-comparison.html">主流传输协议对比与选择建议</a> · <a href="../tuijian/2026-jichang-tuijian-guide.html">2026 机场推荐选购指南</a>。</p>
+        </div>
+      
+
+<!-- INTERLINK-START -->
+            <nav class="pager-cards" aria-label="上下篇连续阅读">
+              <a class="pager-card is-prev" href="what-is-airport-node-and-subscription.html">
+                <span class="pager-card-label">← 上一篇</span>
+                <span class="pager-card-title">什么是机场节点与订阅链接？新手必读基础术语汇总</span>
+              </a>
+              <a class="pager-card is-next" href="mainstream-protocols-comparison.html">
+                <span class="pager-card-label">下一篇 →</span>
+                <span class="pager-card-title">Shadowsocks、VLESS、Trojan 与 Hysteria2 协议对比</span>
+              </a>
+            </nav>
+
+            <section class="related-hub" aria-label="站内延伸阅读与热门内链">
+              <h2 class="related-hub-title">相关推荐与站内延伸阅读</h2>
+              <div class="related-hub-grid">
+                <a class="related-link-item" href="../tuijian/index.html"><span class="related-link-tag">机场推荐</span><span>查看全部 16 家机场推荐与价格对比</span></a>
+                <a class="related-link-item" href="../ceping/muguang-review.html"><span class="related-link-tag">品牌测评</span><span>#2 暮光网络（¥20/月 · 120GB）</span></a>
+                <a class="related-link-item" href="../jiaocheng/mobile-ios-android-subscription-guide.html"><span class="related-link-tag">使用教程</span><span>移动端（iOS / Android）订阅配置与省电分流设置说明</span></a>
+                <a class="related-link-item" href="../blog/site-editorial-standards-2026.html"><span class="related-link-tag">博客延伸</span><span>机场节点知识库内容维护规范与参数核验周期说明</span></a>
+              </div>
+            </section>
+            <!-- INTERLINK-END -->
+          </article>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="../index.html">首页</a>
+            <a href="../about/index.html">关于本站</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../search/index.html">站内搜索</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>订阅链接无法更新与节点超时排查清单 - 常见问题处理 | 机场节点知识库</title>
+  <meta name="description" content="整理客户端订阅拉取失败、全部节点超时或部分网站打不开时的标准排查步骤，覆盖系统时间、代理冲突与 DNS 设置。" />
+  <link rel="canonical" href="https://jichangtui.top/zhishiku/subscription-update-failed-troubleshooting.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="../index.html">
+        <img src="../favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+
+      <a class="sidebar-search-link" href="../search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="../index.html"><span>首页概览</span></a></li>
+        <li><a href="../tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="../zhishiku/index.html" aria-current="page"><span>知识库词条</span></a></li>
+        <li><a href="../jiaocheng/index.html"><span>使用教程</span></a></li>
+        <li><a href="../blog/index.html"><span>博客文章</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="../about/index.html"><span>关于本站</span></a></li>
+        <li><a href="../contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="../privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="../sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">知识库 · jichangtui.top</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="../tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="../paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="index.html">知识库</a></li>
+          <li><span aria-current="page">订阅更新失败与节点超时排查清单</span></li>
+        </ol>
+      </nav>
+
+      <article class="article-shell">
+        <header class="article-header">
+          <div class="card-meta"><a class="badge badge-primary" href="index.html">知识库</a><span class="badge badge-neutral">排查与安全</span></div>
+          <h1>订阅链接无法更新与节点超时排查清单</h1>
+          <p class="article-summary">整理客户端订阅拉取失败、全部节点超时或部分网站打不开时的 5 步标准排查流程。</p>
+          <div class="article-meta-bar">
+            <span>发布：<time datetime="2026-11-12">2026-11-12</time></span>
+            <span>更新：<time datetime="2026-12-17">2026-12-17</time></span>
+          </div>
+        </header>
+
+        <div class="prose">
+          <h2>1. 检查本地系统时间</h2>
+          <p>TLS 类协议对设备时间高度敏感，若时间偏差超过 1 分钟会导致握手失败。请在系统设置中开启自动同步网络时间。</p>
+          <h2>2. 排查代理软件与浏览器插件冲突</h2>
+          <p>确认未同时开启两个代理客户端或系统 VPN；更新订阅前若旧节点已失效，请先关闭“系统代理”再拉取。</p>
+          <h2>3. 核对套餐余额与最新订阅地址</h2>
+          <p>登录服务商面板确认套餐未到期、流量未耗尽，并确认未更换新订阅域名。</p>
+          <h2>4. 检查客户端内核版本</h2>
+          <p>若订阅包含 VLESS Reality 或 Hysteria2 节点，需使用支持对应协议的 Mihomo / Sing-box 内核客户端。配置教程见 <a href="../jiaocheng/clash-mihomo-windows-macos-setup.html">桌面端入门教程</a>。</p>
+          <h2>5. 排查 DNS 与单节点波动</h2>
+          <p>尝试开启客户端 Fake-IP 或切换其他地区节点验证；如需更高可用性，推荐阅读 <a href="../blog/backup-subscription-best-practices.html">双订阅容灾方案说明</a>。</p>
+        </div>
+      
+
+<!-- INTERLINK-START -->
+            <nav class="pager-cards" aria-label="上下篇连续阅读">
+              <a class="pager-card is-prev" href="mainstream-protocols-comparison.html">
+                <span class="pager-card-label">← 上一篇</span>
+                <span class="pager-card-title">Shadowsocks、VLESS、Trojan 与 Hysteria2 协议对比</span>
+              </a>
+              <a class="pager-card is-next" href="what-is-airport-node-and-subscription.html">
+                <span class="pager-card-label">下一篇 →</span>
+                <span class="pager-card-title">什么是机场节点与订阅链接？新手必读基础术语汇总</span>
+              </a>
+            </nav>
+
+            <section class="related-hub" aria-label="站内延伸阅读与热门内链">
+              <h2 class="related-hub-title">相关推荐与站内延伸阅读</h2>
+              <div class="related-hub-grid">
+                <a class="related-link-item" href="../tuijian/index.html"><span class="related-link-tag">机场推荐</span><span>查看全部 16 家机场推荐与价格对比</span></a>
+                <a class="related-link-item" href="../ceping/dalaoyun-review.html"><span class="related-link-tag">品牌测评</span><span>#4 大佬云（¥18/月 · 180GB）</span></a>
+                <a class="related-link-item" href="../jiaocheng/windows-flclash-quickstart.html"><span class="related-link-tag">使用教程</span><span>FlClash Windows 极简上手：跨平台客户端导入与测速指南</span></a>
+                <a class="related-link-item" href="../blog/budget-30-yuan-premium-guide.html"><span class="related-link-tag">博客延伸</span><span>25–30 元高稳定专线方案怎么看？高频办公选型参考</span></a>
+              </div>
+            </section>
+            <!-- INTERLINK-END -->
+          </article>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="../index.html">首页</a>
+            <a href="../about/index.html">关于本站</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../search/index.html">站内搜索</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

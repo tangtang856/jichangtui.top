@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <rect width="640" height="360" rx="16" fill="#F0F9FF"/>
+  <rect x="32" y="32" width="576" height="296" rx="12" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+  <rect x="64" y="64" width="108" height="28" rx="14" fill="#E0F2FE"/>
+  <text x="86" y="83" fill="#0369A1" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600">知识库</text>
+  <text x="64" y="130" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700">核心概念、协议与线路图谱</text>
+  <rect x="64" y="164" width="244" height="54" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="84" y="197" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600">入门基础 · 订阅与倍率</text>
+  <rect x="332" y="164" width="244" height="54" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="352" y="197" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600">线路架构 · 中转与专线</text>
+  <rect x="64" y="234" width="244" height="54" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="84" y="267" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600">传输协议 · VLESS / Hy2</text>
+  <rect x="332" y="234" width="244" height="54" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="352" y="267" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600">排查与安全 · DNS 与隐私</text>
+</svg>

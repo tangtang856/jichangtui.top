@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>机场节点知识库 - 线路、协议、订阅与常见问题词条 | 机场节点知识库</title>
+  <meta name="description" content="按基础概念、传输协议、线路架构、故障排查等主题系统整理机场节点相关知识条目，适合入门查阅与进阶参考。" />
+  <link rel="canonical" href="https://jichangtui.top/zhishiku/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="机场节点知识库" />
+  <meta property="og:title" content="机场节点知识库 - 线路、协议、订阅与常见问题词条" />
+  <meta property="og:description" content="按基础概念、传输协议、线路架构、故障排查等主题系统整理机场节点相关知识条目。" />
+  <meta property="og:url" content="https://jichangtui.top/zhishiku/index.html" />
+  <meta property="og:image" content="https://jichangtui.top/images/section-zhishiku.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangtui.top/"},
+      {"@type": "ListItem", "position": 2, "name": "知识库", "item": "https://jichangtui.top/zhishiku/index.html"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="../index.html">
+        <img src="../favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+
+      <a class="sidebar-search-link" href="../search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="../index.html"><span>首页概览</span></a></li>
+        <li><a href="../tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="../zhishiku/index.html" aria-current="page"><span>知识库词条</span></a></li>
+        <li><a href="../jiaocheng/index.html"><span>使用教程</span></a></li>
+        <li><a href="../blog/index.html"><span>博客文章</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="../about/index.html"><span>关于本站</span></a></li>
+        <li><a href="../contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="../privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="../sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">知识库 · jichangtui.top</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="../tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="../paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><span aria-current="page">知识库</span></li>
+        </ol>
+      </nav>
+
+      <section class="page-header has-visual">
+        <div>
+          <span class="badge badge-primary">按主题分类</span>
+          <h1>知识库：线路、协议、订阅与排障词条</h1>
+          <p>知识库按主题模块化组织，使用通俗易懂的语言解释专线与中转、常见传输协议、订阅链接管理、倍率计费等核心概念，帮助你先看懂参数再做选择。</p>
+        </div>
+        <img src="../images/section-zhishiku.svg" alt="机场节点知识库主题架构示意图" width="640" height="360" />
+      </section>
+
+      <nav class="filter-bar" aria-label="知识库主题快速跳转">
+        <a class="filter-chip" href="#topic-basics" style="text-decoration:none;">入门基础</a>
+        <a class="filter-chip" href="#topic-lines" style="text-decoration:none;">线路与架构</a>
+        <a class="filter-chip" href="#topic-protocols" style="text-decoration:none;">传输协议</a>
+        <a class="filter-chip" href="#topic-troubleshooting" style="text-decoration:none;">排查与安全</a>
+      </nav>
+
+      <section class="section-block" id="topic-basics" aria-labelledby="heading-basics">
+        <div class="section-heading">
+          <div>
+            <h2 id="heading-basics">入门基础</h2>
+            <p>机场、节点、订阅链接、流量倍率等核心术语解析。</p>
+          </div>
+          <span class="badge badge-neutral">1 个词条</span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">入门基础</span><time datetime="2026-12-16">更新于 2026-12-16</time></div>
+              <h3 class="card-title"><a href="what-is-airport-node-and-subscription.html">什么是机场节点与订阅链接？新手必读基础术语汇总</a></h3>
+              <p class="card-excerpt">用通俗语言解释机场、节点、订阅链接、流量倍率、分流规则与原生 IP 等常见术语。</p>
+              <div class="card-footer"><span class="tag-pill">#新手入门</span><a href="what-is-airport-node-and-subscription.html">阅读全文 →</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="topic-lines" aria-labelledby="heading-lines">
+        <div class="section-heading">
+          <div>
+            <h2 id="heading-lines">线路与架构</h2>
+            <p>直连、公网中转、IPLC/IEPL 专线与原生 IP 差异。</p>
+          </div>
+          <span class="badge badge-neutral">1 个词条</span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">线路与架构</span><time datetime="2026-12-19">更新于 2026-12-19</time></div>
+              <h3 class="card-title"><a href="direct-relay-iplc-iepl-differences.html">直连、公网中转与 IPLC/IEPL 专线有什么区别？线路架构图解</a></h3>
+              <p class="card-excerpt">清晰拆解三类线路的工作路径、成本差异与晚高峰表现，帮助你按需选择节点方案。</p>
+              <div class="card-footer"><span class="tag-pill">#IEPL</span><a href="direct-relay-iplc-iepl-differences.html">阅读全文 →</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="topic-protocols" aria-labelledby="heading-protocols">
+        <div class="section-heading">
+          <div>
+            <h2 id="heading-protocols">传输协议</h2>
+            <p>Shadowsocks、VLESS、Trojan、Hysteria2 等协议特点。</p>
+          </div>
+          <span class="badge badge-neutral">1 个词条</span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">传输协议</span><time datetime="2026-12-14">更新于 2026-12-14</time></div>
+              <h3 class="card-title"><a href="mainstream-protocols-comparison.html">Shadowsocks、VLESS、Trojan 与 Hysteria2 协议对比与选择建议</a></h3>
+              <p class="card-excerpt">对比四种常见节点传输协议的技术特点、客户端兼容性与适用网络环境。</p>
+              <div class="card-footer"><span class="tag-pill">#传输协议</span><a href="mainstream-protocols-comparison.html">阅读全文 →</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="topic-troubleshooting" aria-labelledby="heading-troubleshooting">
+        <div class="section-heading">
+          <div>
+            <h2 id="heading-troubleshooting">排查与安全</h2>
+            <p>订阅更新失败、DNS 泄露、账号与隐私防护要点。</p>
+          </div>
+          <span class="badge badge-neutral">1 个词条</span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">排查与安全</span><time datetime="2026-12-17">更新于 2026-12-17</time></div>
+              <h3 class="card-title"><a href="subscription-update-failed-troubleshooting.html">订阅链接无法更新与节点超时排查清单</a></h3>
+              <p class="card-excerpt">整理客户端拉取订阅失败、全部节点超时或部分网站打不开时的 5 步标准排查流程。</p>
+              <div class="card-footer"><span class="tag-pill">#故障排查</span><a href="subscription-update-failed-troubleshooting.html">阅读全文 →</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="../index.html">首页</a>
+            <a href="../about/index.html">关于本站</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../search/index.html">站内搜索</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

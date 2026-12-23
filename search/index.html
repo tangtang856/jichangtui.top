@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>站内搜索 - 检索机场推荐、知识库、教程与测评内容 | 机场节点知识库</title>
+  <meta name="description" content="在机场节点知识库（jichangtui.top）站内快速搜索机场推荐指南、协议词条、客户端教程、排行档案与测评文章。" />
+  <link rel="canonical" href="https://jichangtui.top/search/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="../index.html">
+        <img src="../favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+
+      <a class="sidebar-search-link" href="../search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="../index.html"><span>首页概览</span></a></li>
+        <li><a href="../tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="../zhishiku/index.html"><span>知识库词条</span></a></li>
+        <li><a href="../jiaocheng/index.html"><span>使用教程</span></a></li>
+        <li><a href="../blog/index.html"><span>博客文章</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="../about/index.html"><span>关于本站</span></a></li>
+        <li><a href="../contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="../privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="../sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">站内搜索 · jichangtui.top</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="../tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="../paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><span aria-current="page">站内搜索</span></li>
+        </ol>
+      </nav>
+
+      <section class="page-header">
+        <div>
+          <span class="badge badge-primary">本地与线上通用检索</span>
+          <h1>站内搜索</h1>
+          <p>支持按关键词（如“机场推荐”“IEPL”“Hysteria2”“月付”“订阅”）和栏目实时筛选，离线双击（file://）与上线后均可直接使用。</p>
+        </div>
+      </section>
+
+      <form class="search-box" id="search-form" role="search">
+        <label class="sr-only" for="search-input">输入搜索关键词</label>
+        <input id="search-input" name="q" type="search" class="search-input" placeholder="输入关键词，例如：机场推荐、IEPL、订阅、月付、Clash..." autocomplete="off" />
+        <button type="submit" class="btn btn-primary">搜索</button>
+      </form>
+
+      <div class="filter-bar" role="group" aria-label="按栏目筛选搜索结果">
+        <button type="button" class="filter-chip is-active" data-section="all">全部栏目</button>
+        <button type="button" class="filter-chip" data-section="tuijian">机场推荐</button>
+        <button type="button" class="filter-chip" data-section="paihang">机场排行</button>
+        <button type="button" class="filter-chip" data-section="ceping">机场测评</button>
+        <button type="button" class="filter-chip" data-section="zhishiku">知识库</button>
+        <button type="button" class="filter-chip" data-section="jiaocheng">使用教程</button>
+        <button type="button" class="filter-chip" data-section="blog">博客文章</button>
+      </div>
+
+      <p id="search-status" style="color: var(--color-text-muted); margin-bottom: 1rem;"></p>
+      <div id="search-results" class="grid-2" aria-live="polite"></div>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="../index.html">首页</a>
+            <a href="../about/index.html">关于本站</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../search/index.html">站内搜索</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/site.js" defer></script>
+  <script src="../js/search-data.js"></script>
+  <script>
+    (() => {
+      const form = document.getElementById('search-form');
+      const input = document.getElementById('search-input');
+      const statusEl = document.getElementById('search-status');
+      const resultsEl = document.getElementById('search-results');
+      const chips = document.querySelectorAll('.filter-chip[data-section]');
+      const items = Array.isArray(window.SITE_SEARCH_INDEX) ? window.SITE_SEARCH_INDEX : [];
+      let currentSection = 'all';
+
+      const params = new URLSearchParams(window.location.search);
+      input.value = params.get('q') || '';
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function render() {
+        const q = input.value.trim().toLowerCase();
+        const keywords = q ? q.split(/\s+/).filter(Boolean) : [];
+        const filtered = items.filter((item) => {
+          if (currentSection !== 'all' && item.sectionKey !== currentSection) return false;
+          if (!keywords.length) return true;
+          const haystack = [item.title, item.description, item.section, item.category, ...(item.tags || [])].join(' ').toLowerCase();
+          return keywords.every((kw) => haystack.includes(kw));
+        });
+
+        statusEl.textContent = q
+          ? '关键词「' + input.value.trim() + '」共找到 ' + filtered.length + ' 条结果'
+          : '当前展示全站共 ' + filtered.length + ' 条可检索内容';
+
+        if (!filtered.length) {
+          resultsEl.innerHTML = '<div class="sidebar-box"><p style="margin:0;">未找到匹配内容，请尝试更简短的关键词，或前往 <a href="../zhishiku/index.html">知识库</a> 浏览。</p></div>';
+          return;
+        }
+
+        resultsEl.innerHTML = filtered.map((item) => {
+          const href = '../' + item.relPath;
+          return (
+            '<article class="card"><div class="card-body">' +
+            '<div class="card-meta"><span class="badge badge-primary">' + escapeHtml(item.section) + '</span>' +
+            '<span>' + escapeHtml(item.category) + '</span><span>更新：' + escapeHtml(item.date) + '</span></div>' +
+            '<h2 class="card-title"><a href="' + escapeHtml(href) + '">' + escapeHtml(item.title) + '</a></h2>' +
+            '<p class="card-excerpt">' + escapeHtml(item.description) + '</p>' +
+            '<div class="card-footer"><span style="color:var(--color-text-muted);font-size:0.82rem;">' +
+            (item.tags || []).slice(0, 3).map((t) => '#' + escapeHtml(t)).join(' ') +
+            '</span><a href="' + escapeHtml(href) + '">查看详情 →</a></div>' +
+            '</div></article>'
+          );
+        }).join('');
+      }
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        render();
+      });
+      input.addEventListener('input', render);
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          currentSection = chip.getAttribute('data-section') || 'all';
+          chips.forEach((c) => c.classList.remove('is-active'));
+          chip.classList.add('is-active');
+          render();
+        });
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

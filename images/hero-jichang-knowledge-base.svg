@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" fill="none">
+  <rect width="800" height="460" rx="20" fill="#F1F5F9"/>
+  <rect x="24" y="24" width="752" height="412" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="56" y="56" width="210" height="32" rx="8" fill="#E0F2FE"/>
+  <text x="74" y="77" fill="#0369A1" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">结构化筛选与知识体系</text>
+  <rect x="56" y="114" width="206" height="128" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <circle cx="88" cy="146" r="14" fill="#0284C7"/>
+  <text x="82" y="151" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">1</text>
+  <text x="112" y="151" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">看懂基础参数</text>
+  <text x="74" y="182" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">专线 / 中转 / 协议</text>
+  <text x="74" y="204" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">流量倍率与设备限制</text>
+  <text x="74" y="226" fill="#0284C7" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600">知识库词条 →</text>
+
+  <rect x="296" y="114" width="206" height="128" rx="12" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.5"/>
+  <circle cx="328" cy="146" r="14" fill="#0F4C81"/>
+  <text x="322" y="151" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">2</text>
+  <text x="352" y="151" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">按需对比方案</text>
+  <text x="314" y="182" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">按预算与场景筛选</text>
+  <text x="314" y="204" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">横向对比排行与测评</text>
+  <text x="314" y="226" fill="#0F4C81" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600">机场推荐与排行 →</text>
+
+  <rect x="536" y="114" width="206" height="128" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <circle cx="568" cy="146" r="14" fill="#0D9488"/>
+  <text x="562" y="151" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">3</text>
+  <text x="592" y="151" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">完成客户端配置</text>
+  <text x="554" y="182" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">订阅导入与规则分流</text>
+  <text x="554" y="204" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">多端同步与故障排查</text>
+  <text x="554" y="226" fill="#0D9488" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600">使用教程指引 →</text>
+
+  <path d="M264 178H294" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M504 178H534" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <rect x="56" y="274" width="686" height="124" rx="12" fill="#0F172A"/>
+  <text x="84" y="310" fill="#E2E8F0" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600">全站字段可追踪维护</text>
+  <text x="84" y="338" fill="#94A3B8" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">价格区间 · 服务状态 · 协议支持 · 最近核验日期</text>
+  <rect x="84" y="356" width="110" height="24" rx="12" fill="#065F46"/>
+  <text x="102" y="373" fill="#A7F3D0" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">状态可核验</text>
+  <rect x="208" y="356" width="124" height="24" rx="12" fill="#1E3A8A"/>
+  <text x="226" y="373" fill="#BFDBFE" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">结构化对比表</text>
+  <rect x="346" y="356" width="124" height="24" rx="12" fill="#334155"/>
+  <text x="364" y="373" fill="#E2E8F0" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">多端配置教程</text>
+</svg>

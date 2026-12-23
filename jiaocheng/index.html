@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>客户端使用教程（30 篇） - Windows/macOS/iOS/Android/Linux 全平台指南 | 机场节点知识库</title>
+  <meta name="description" content="收录 30 篇全平台客户端安装、订阅导入、规则分流、TUN 模式与故障排查分步教程，支持按系统快速筛选。" />
+  <link rel="canonical" href="https://jichangtui.top/jiaocheng/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="机场节点知识库" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="客户端使用教程（30 篇） - Windows/macOS/iOS/Android/Linux 全平台指南 | 机场节点知识库" />
+  <meta property="og:description" content="收录 30 篇全平台客户端安装、订阅导入、规则分流、TUN 模式与故障排查分步教程，支持按系统快速筛选。" />
+  <meta property="og:url" content="https://jichangtui.top/jiaocheng/index.html" />
+  <meta property="og:image" content="https://jichangtui.top/images/og-jichangtui-cover.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"客户端使用教程","url":"https://jichangtui.top/jiaocheng/index.html","inLanguage":"zh-CN"}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="../index.html">
+        <img src="../favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+      <a class="sidebar-search-link" href="../search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="../index.html"><span>首页概览</span></a></li>
+        <li><a href="../tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="../zhishiku/index.html"><span>知识库词条</span></a></li>
+        <li><a href="../jiaocheng/index.html" aria-current="page"><span>使用教程</span></a></li>
+        <li><a href="../blog/index.html"><span>博客文章</span></a></li>
+      </ul>
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="../about/index.html"><span>关于本站</span></a></li>
+        <li><a href="../contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="../privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="../sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">使用教程 · jichangtui.top</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="../tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="../paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+          <ol>
+            <li><a href="../index.html">首页</a></li>
+            <li><a href="index.html">使用教程</a></li>
+            <li><span aria-current="page">全部 30 篇教程</span></li>
+          </ol>
+        </nav>
+        
+      <section class="page-header has-visual">
+        <div>
+          <span class="badge badge-primary">共 30 篇分步教程</span>
+          <h1>使用教程：全平台客户端安装、订阅导入与进阶分流</h1>
+          <p>覆盖 Windows、macOS、iOS、Android、Linux / 软路由及进阶规则分流共 30 篇实用教程，支持下方按平台一键筛选。</p>
+        </div>
+        <img src="../images/section-jiaocheng.svg" alt="客户端使用教程步骤流程图示意" width="640" height="360" />
+      </section>
+
+      <div class="filter-bar" role="group" aria-label="按平台筛选教程">
+        <button type="button" class="filter-chip is-active" data-filter="all">全部 30 篇</button>
+        <button type="button" class="filter-chip" data-filter="windows">Windows</button>
+        <button type="button" class="filter-chip" data-filter="macos">macOS</button>
+        <button type="button" class="filter-chip" data-filter="ios">iOS</button>
+        <button type="button" class="filter-chip" data-filter="android">Android</button>
+        <button type="button" class="filter-chip" data-filter="linux">Linux / 路由器</button>
+        <button type="button" class="filter-chip" data-filter="rules">进阶规则</button>
+      </div>
+
+      <section class="section-block" aria-labelledby="tutorial-list-heading">
+        <div class="section-heading">
+          <h2 id="tutorial-list-heading">全部客户端教程（30 篇）</h2>
+          <a href="../zhishiku/subscription-update-failed-troubleshooting.html">遇到报错？查看排查清单 →</a>
+        </div>
+        <div class="grid-2" id="ranking-cards">
+          <article class="card" data-category="windows">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Windows / macOS</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-12-21">2026-12-21</time></div>
+              <h3 class="card-title"><a href="clash-mihomo-windows-macos-setup.html">Windows / macOS 客户端导入订阅与规则分流入门教程</a></h3>
+              <p class="card-excerpt">面向新手的桌面端客户端配置教程，按步演示订阅链接导入、规则模式开启、节点延迟测速及常见问题处理。</p>
+              <div class="card-footer"><span class="tag-pill">#Windows / macOS</span><a href="clash-mihomo-windows-macos-setup.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="ios">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">iOS / Android</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-12-19">2026-12-19</time></div>
+              <h3 class="card-title"><a href="mobile-ios-android-subscription-guide.html">移动端（iOS / Android）订阅配置与省电分流设置说明</a></h3>
+              <p class="card-excerpt">介绍手机端导入节点订阅、开启自动分流规则、降低后台耗电以及在 Wi-Fi 与蜂窝网络间平滑切换的实用设置。</p>
+              <div class="card-footer"><span class="tag-pill">#iOS / Android</span><a href="mobile-ios-android-subscription-guide.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="windows">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Windows</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-12-22">2026-12-22</time></div>
+              <h3 class="card-title"><a href="windows-clash-verge-rev-guide.html">Windows 安装与配置 Clash Verge Rev 完整图文步骤</a></h3>
+              <p class="card-excerpt">从安装包校验、导入订阅、开启系统代理到自动更新间隔设置的完整 Windows 新手教程。</p>
+              <div class="card-footer"><span class="tag-pill">#Windows</span><a href="windows-clash-verge-rev-guide.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="windows">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Windows</span><span class="badge badge-neutral">入门 · 约 4 分钟</span><time datetime="2026-12-21">2026-12-21</time></div>
+              <h3 class="card-title"><a href="windows-flclash-quickstart.html">FlClash Windows 极简上手：跨平台客户端导入与测速指南</a></h3>
+              <p class="card-excerpt">介绍轻量简洁的 FlClash 在 Windows 下的订阅拉取、规则模式切换与开机自启设置。</p>
+              <div class="card-footer"><span class="tag-pill">#Windows</span><a href="windows-flclash-quickstart.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="windows">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Windows</span><span class="badge badge-neutral">入门 · 约 6 分钟</span><time datetime="2026-12-20">2026-12-20</time></div>
+              <h3 class="card-title"><a href="windows-v2rayn-setup-guide.html">v2rayN Windows 订阅管理、内核切换与路由分流配置教程</a></h3>
+              <p class="card-excerpt">手把手演示 v2rayN 导入通用订阅、切换 Xray/Sing-box 内核以及开启绕过大陆路由。</p>
+              <div class="card-footer"><span class="tag-pill">#Windows</span><a href="windows-v2rayn-setup-guide.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="windows">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Windows</span><span class="badge badge-neutral">进阶 · 约 5 分钟</span><time datetime="2026-12-19">2026-12-19</time></div>
+              <h3 class="card-title"><a href="windows-tun-mode-setup.html">Windows 客户端开启 TUN 虚拟网卡模式：让终端与软件全部走代理</a></h3>
+              <p class="card-excerpt">解决命令行、游戏启动器与桌面软件不遵循系统代理的问题，含服务模式安装步骤。</p>
+              <div class="card-footer"><span class="tag-pill">#Windows</span><a href="windows-tun-mode-setup.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="windows">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Windows</span><span class="badge badge-neutral">进阶 · 约 4 分钟</span><time datetime="2026-12-18">2026-12-18</time></div>
+              <h3 class="card-title"><a href="windows-terminal-git-proxy.html">Windows PowerShell、CMD 与 Git 命令行代理配置方法</a></h3>
+              <p class="card-excerpt">提供一行式临时代理与 Git 专属代理配置命令，加速代码克隆与依赖下载。</p>
+              <div class="card-footer"><span class="tag-pill">#Windows</span><a href="windows-terminal-git-proxy.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="windows">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Windows</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-12-17">2026-12-17</time></div>
+              <h3 class="card-title"><a href="windows-proxy-conflict-fix.html">Windows 代理端口占用与关闭软件后无法上网的修复步骤</a></h3>
+              <p class="card-excerpt">快速排查系统代理残留、浏览器扩展冲突与本地端口被占用导致的断网故障。</p>
+              <div class="card-footer"><span class="tag-pill">#Windows</span><a href="windows-proxy-conflict-fix.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="macos">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">macOS</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-12-16">2026-12-16</time></div>
+              <h3 class="card-title"><a href="macos-clash-verge-rev-install.html">macOS（Apple Silicon / Intel）安装 Clash Verge Rev 与权限设置</a></h3>
+              <p class="card-excerpt">区分 M 系列芯片与 Intel 版本安装包，解决首次打开提示“无法验证开发者”问题。</p>
+              <div class="card-footer"><span class="tag-pill">#macOS</span><a href="macos-clash-verge-rev-install.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="macos">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">macOS</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-12-15">2026-12-15</time></div>
+              <h3 class="card-title"><a href="macos-mihomo-party-guide.html">Mihomo Party macOS 配置教程：订阅导入、规则覆写与状态栏切换</a></h3>
+              <p class="card-excerpt">介绍界面直观的 Mihomo Party 在 macOS 上的快速导入、延迟测试与系统代理开关。</p>
+              <div class="card-footer"><span class="tag-pill">#macOS</span><a href="macos-mihomo-party-guide.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="macos">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">macOS</span><span class="badge badge-neutral">进阶 · 约 8 分钟</span><time datetime="2026-12-14">2026-12-14</time></div>
+              <h3 class="card-title"><a href="macos-surge-loon-rule-mindset.html">macOS 进阶分流思维入门：策略组、规则集与直连放行整理</a></h3>
+              <p class="card-excerpt">面向希望精细化控制办公与影音流量的 macOS 用户，理清策略组层级结构。</p>
+              <div class="card-footer"><span class="tag-pill">#macOS</span><a href="macos-surge-loon-rule-mindset.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="macos">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">macOS</span><span class="badge badge-neutral">进阶 · 约 4 分钟</span><time datetime="2026-12-13">2026-12-13</time></div>
+              <h3 class="card-title"><a href="macos-zsh-homebrew-proxy.html">macOS 终端（zsh）与 Homebrew 走代理的快捷别名配置</a></h3>
+              <p class="card-excerpt">在 ~/.zshrc 中添加一键开启/关闭代理函数，显著加快 brew、curl 与 npm 速度。</p>
+              <div class="card-footer"><span class="tag-pill">#macOS</span><a href="macos-zsh-homebrew-proxy.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="macos">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">macOS</span><span class="badge badge-neutral">入门 · 约 3 分钟</span><time datetime="2026-12-12">2026-12-12</time></div>
+              <h3 class="card-title"><a href="macos-sleep-wake-reconnect.html">macOS 合盖休眠唤醒后节点断连？快速排查与设置建议</a></h3>
+              <p class="card-excerpt">梳理系统节能策略、TUN 模式与 DNS 缓存刷新方法，恢复唤醒后的秒连体验。</p>
+              <div class="card-footer"><span class="tag-pill">#macOS</span><a href="macos-sleep-wake-reconnect.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="ios">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">iOS</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-12-11">2026-12-11</time></div>
+              <h3 class="card-title"><a href="ios-shadowrocket-quickstart.html">iOS Shadowrocket（小火箭）订阅导入与规则配置入门</a></h3>
+              <p class="card-excerpt">演示新增 Subscribe 订阅、开启打开时自动更新、配置模式分流与连通性测试。</p>
+              <div class="card-footer"><span class="tag-pill">#iOS</span><a href="ios-shadowrocket-quickstart.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="ios">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">iOS</span><span class="badge badge-neutral">入门 · 约 6 分钟</span><time datetime="2026-12-10">2026-12-10</time></div>
+              <h3 class="card-title"><a href="ios-stash-profile-guide.html">iOS Stash 导入 Clash 订阅与策略组管理教程</a></h3>
+              <p class="card-excerpt">适合习惯 Clash 生态的 iPhone/iPad 用户，完整复用现有 YAML 订阅与规则。</p>
+              <div class="card-footer"><span class="tag-pill">#iOS</span><a href="ios-stash-profile-guide.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="ios">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">iOS</span><span class="badge badge-neutral">进阶 · 约 8 分钟</span><time datetime="2026-12-09">2026-12-09</time></div>
+              <h3 class="card-title"><a href="ios-quantumult-x-basics.html">Quantumult X（圈X）基础订阅导入与分流规则入门</a></h3>
+              <p class="card-excerpt">讲解资源解析器、节点订阅添加与常用分流策略切换的基础操作流程。</p>
+              <div class="card-footer"><span class="tag-pill">#iOS</span><a href="ios-quantumult-x-basics.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="ios">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">iOS</span><span class="badge badge-neutral">进阶 · 约 5 分钟</span><time datetime="2026-12-08">2026-12-08</time></div>
+              <h3 class="card-title"><a href="ios-on-demand-auto-connect.html">iOS 按需连接（On-Demand）设置：切换 Wi-Fi 与 5G 自动保活</a></h3>
+              <p class="card-excerpt">配置指定无线网络自动直连或自动开启连接，提升日常外出通勤体验。</p>
+              <div class="card-footer"><span class="tag-pill">#iOS</span><a href="ios-on-demand-auto-connect.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="ios">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">iOS</span><span class="badge badge-neutral">入门 · 约 4 分钟</span><time datetime="2026-12-07">2026-12-07</time></div>
+              <h3 class="card-title"><a href="ios-battery-saving-settings.html">iOS 代理客户端省电优化：减少后台唤醒与测速耗电</a></h3>
+              <p class="card-excerpt">通过合理设置测速间隔、关闭非必要日志记录与精简规则集，显著延长手机续航。</p>
+              <div class="card-footer"><span class="tag-pill">#iOS</span><a href="ios-battery-saving-settings.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="android">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Android</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-12-06">2026-12-06</time></div>
+              <h3 class="card-title"><a href="android-clash-meta-cmfa-guide.html">Android Clash Meta（CMFA）导入订阅与分流设置教程</a></h3>
+              <p class="card-excerpt">安卓端安装 CMFA、粘贴订阅链接、启用自动更新与选择 Rule 模式的分步指南。</p>
+              <div class="card-footer"><span class="tag-pill">#Android</span><a href="android-clash-meta-cmfa-guide.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="android">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Android</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-12-05">2026-12-05</time></div>
+              <h3 class="card-title"><a href="android-v2rayng-setup-guide.html">Android v2rayNG 订阅更新、路由模式与分应用代理教程</a></h3>
+              <p class="card-excerpt">轻量省电的安卓经典客户端配置方法，重点演示绕过局域网与大陆地址设置。</p>
+              <div class="card-footer"><span class="tag-pill">#Android</span><a href="android-v2rayng-setup-guide.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="android">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Android</span><span class="badge badge-neutral">进阶 · 约 6 分钟</span><time datetime="2026-12-04">2026-12-04</time></div>
+              <h3 class="card-title"><a href="android-singbox-quickstart.html">Sing-box for Android 新手上手：导入配置与协议兼容指南</a></h3>
+              <p class="card-excerpt">适配最新 VLESS Reality / Hysteria2 协议的安卓端配置与日常切换说明。</p>
+              <div class="card-footer"><span class="tag-pill">#Android</span><a href="android-singbox-quickstart.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="android">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Android</span><span class="badge badge-neutral">入门 · 约 4 分钟</span><time datetime="2026-12-03">2026-12-03</time></div>
+              <h3 class="card-title"><a href="android-background-keepalive.html">Android 锁屏断连怎么办？电池无限制与后台保活设置汇总</a></h3>
+              <p class="card-excerpt">覆盖小米、华为/荣耀、OPPO/一加、vivo 与原生安卓的后台防清理关键开关。</p>
+              <div class="card-footer"><span class="tag-pill">#Android</span><a href="android-background-keepalive.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="linux">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Linux / 路由器</span><span class="badge badge-neutral">入门 · 约 6 分钟</span><time datetime="2026-12-02">2026-12-02</time></div>
+              <h3 class="card-title"><a href="linux-ubuntu-desktop-setup.html">Ubuntu / Debian Linux 桌面端代理客户端安装与系统设置</a></h3>
+              <p class="card-excerpt">介绍 AppImage / deb 安装包部署、GNOME 系统代理联动及终端验证方法。</p>
+              <div class="card-footer"><span class="tag-pill">#Linux / 路由器</span><a href="linux-ubuntu-desktop-setup.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="linux">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Linux / 路由器</span><span class="badge badge-neutral">进阶 · 约 6 分钟</span><time datetime="2026-12-01">2026-12-01</time></div>
+              <h3 class="card-title"><a href="linux-cli-proxychains-guide.html">Linux 服务器与命令行使用代理：环境变量与 proxychains 教程</a></h3>
+              <p class="card-excerpt">演示在无桌面环境下通过本地 SOCKS5/HTTP 端口加速 git、apt 与 docker 操作。</p>
+              <div class="card-footer"><span class="tag-pill">#Linux / 路由器</span><a href="linux-cli-proxychains-guide.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="linux">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Linux / 路由器</span><span class="badge badge-neutral">进阶 · 约 10 分钟</span><time datetime="2026-11-30">2026-11-30</time></div>
+              <h3 class="card-title"><a href="openwrt-transparent-proxy-intro.html">OpenWrt 软路由透明代理入门思路：架构选择与防环路要点</a></h3>
+              <p class="card-excerpt">理清主路由与旁路由拓扑差异、DNS 防泄露原则以及固件升级前备份建议。</p>
+              <div class="card-footer"><span class="tag-pill">#Linux / 路由器</span><a href="openwrt-transparent-proxy-intro.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="linux">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">Linux / 路由器</span><span class="badge badge-neutral">入门 · 约 5 分钟</span><time datetime="2026-11-29">2026-11-29</time></div>
+              <h3 class="card-title"><a href="lan-share-proxy-tv-console.html">局域网共享电脑代理给 Apple TV、电视盒子与游戏主机教程</a></h3>
+              <p class="card-excerpt">只需在桌面客户端开启“允许局域网连接”，即可让同 Wi-Fi 下其他设备轻松接入。</p>
+              <div class="card-footer"><span class="tag-pill">#Linux / 路由器</span><a href="lan-share-proxy-tv-console.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="rules">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">进阶规则</span><span class="badge badge-neutral">进阶 · 约 6 分钟</span><time datetime="2026-11-28">2026-11-28</time></div>
+              <h3 class="card-title"><a href="custom-domain-direct-proxy-rules.html">自定义域名直连与走代理规则写法：3 分钟解决分流不准</a></h3>
+              <p class="card-excerpt">通过覆写脚本为特定工作网站或国内站点添加精确规则，无需修改原始订阅文件。</p>
+              <div class="card-footer"><span class="tag-pill">#进阶规则</span><a href="custom-domain-direct-proxy-rules.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="rules">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">进阶规则</span><span class="badge badge-neutral">进阶 · 约 6 分钟</span><time datetime="2026-11-27">2026-11-27</time></div>
+              <h3 class="card-title"><a href="ai-tools-dedicated-routing.html">为 ChatGPT、Claude 与 Gemini 单独指定固定节点分流教程</a></h3>
+              <p class="card-excerpt">将 AI 服务域名独立分组绑定稳定落地节点，避免自动切点引发频繁重新登录。</p>
+              <div class="card-footer"><span class="tag-pill">#进阶规则</span><a href="ai-tools-dedicated-routing.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="rules">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">进阶规则</span><span class="badge badge-neutral">进阶 · 约 6 分钟</span><time datetime="2026-11-26">2026-11-26</time></div>
+              <h3 class="card-title"><a href="streaming-region-auto-groups.html">Netflix / Disney+ / YouTube 按地区自动分组分流配置</a></h3>
+              <p class="card-excerpt">演示如何让不同流媒体平台自动匹配对应解锁地区节点，无需手动来回切换。</p>
+              <div class="card-footer"><span class="tag-pill">#进阶规则</span><a href="streaming-region-auto-groups.html">阅读教程 →</a></div>
+            </div>
+          </article>
+
+          <article class="card" data-category="rules">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-primary">进阶规则</span><span class="badge badge-neutral">进阶 · 约 8 分钟</span><time datetime="2026-11-25">2026-11-25</time></div>
+              <h3 class="card-title"><a href="dual-subscription-fallback-setup.html">双订阅容灾与 Fallback 自动故障转移配置实战</a></h3>
+              <p class="card-excerpt">将主力专线与低价备用订阅（如飞V/飞猫云）整合至故障转移组，主线波动秒级切换。</p>
+              <div class="card-footer"><span class="tag-pill">#进阶规则</span><a href="dual-subscription-fallback-setup.html">阅读教程 →</a></div>
+            </div>
+          </article></div>
+      </section>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="../index.html">首页</a>
+            <a href="../about/index.html">关于本站</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../search/index.html">站内搜索</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

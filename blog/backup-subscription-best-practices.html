@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>双订阅容灾方案说明：主力月付搭配按量备用的实用方法 | 机场节点知识库</title>
+  <meta name="description" content="介绍“主力稳定套餐 + 异构按量备用订阅”的组合方式，帮助办公与开发用户应对突发线路波动或入口维护。" />
+  <link rel="canonical" href="https://jichangtui.top/blog/backup-subscription-best-practices.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="../index.html">
+        <img src="../favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+
+      <a class="sidebar-search-link" href="../search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="../index.html"><span>首页概览</span></a></li>
+        <li><a href="../tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="../zhishiku/index.html"><span>知识库词条</span></a></li>
+        <li><a href="../jiaocheng/index.html"><span>使用教程</span></a></li>
+        <li><a href="../blog/index.html" aria-current="page"><span>博客文章</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="../about/index.html"><span>关于本站</span></a></li>
+        <li><a href="../contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="../privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="../sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">博客文章 · jichangtui.top</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="../tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="../paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="index.html">博客文章</a></li>
+          <li><span aria-current="page">双订阅容灾方案说明</span></li>
+        </ol>
+      </nav>
+
+      <article class="article-shell">
+        <header class="article-header">
+          <div class="card-meta"><a class="badge badge-primary" href="index.html">博客文章</a><span class="badge badge-neutral">实用技巧</span></div>
+          <h1>为什么建议准备一套按量备用订阅？双订阅容灾方案说明</h1>
+          <p class="article-summary">介绍“主力稳定套餐 + 异构按量备用订阅”的组合方式，应对突发线路波动或入口维护。</p>
+          <div class="article-meta-bar">
+            <span>发布：<time datetime="2026-12-01">2026-12-01</time></span>
+            <span>更新：<time datetime="2026-12-17">2026-12-17</time></span>
+          </div>
+        </header>
+
+        <div class="prose">
+          <h2>1. 组合原则：线路异构</h2>
+          <ul>
+            <li><strong>主力订阅</strong>：按月付费，注重晚高峰稳定性与常用地区覆盖。</li>
+            <li><strong>备用订阅</strong>：选择与主力不同上游线路的不限时按量套餐，平时不消耗流量，仅在主力临时维护时应急切换。</li>
+          </ul>
+          <h2>2. 客户端管理方法</h2>
+          <p>在 Clash / Mihomo 或 Shadowrocket 客户端中同时保存两套配置，平时启用主力配置，备用配置每月手动更新一次节点列表即可。导入步骤见 <a href="../jiaocheng/clash-mihomo-windows-macos-setup.html">桌面端配置教程</a>。</p>
+        </div>
+      
+
+<!-- INTERLINK-START -->
+            <nav class="pager-cards" aria-label="上下篇连续阅读">
+              <a class="pager-card is-prev" href="remote-work-network-stability.html">
+                <span class="pager-card-label">← 上一篇</span>
+                <span class="pager-card-title">远程办公与居家开发选机场：重点看这 4 项稳定性指标</span>
+              </a>
+              <a class="pager-card is-next" href="cross-border-ecommerce-node-tips.html">
+                <span class="pager-card-label">下一篇 →</span>
+                <span class="pager-card-title">跨境电商与外贸团队挑选节点服务的注意事项</span>
+              </a>
+            </nav>
+
+            <section class="related-hub" aria-label="站内延伸阅读与热门内链">
+              <h2 class="related-hub-title">相关推荐与站内延伸阅读</h2>
+              <div class="related-hub-grid">
+                <a class="related-link-item" href="../ceping/flashleap-review.html"><span class="related-link-tag">品牌测评</span><span>#7 闪跃 FlashLeap（¥24/月 · 150GB）</span></a>
+                <a class="related-link-item" href="../ceping/laddercloud-review.html"><span class="related-link-tag">品牌测评</span><span>#12 梯子云 LadderCloud（¥25/月 · 125GB）</span></a>
+                <a class="related-link-item" href="../jiaocheng/windows-terminal-git-proxy.html"><span class="related-link-tag">使用教程</span><span>Windows PowerShell、CMD 与 Git 命令行代理配置方法</span></a>
+                <a class="related-link-item" href="../zhishiku/mainstream-protocols-comparison.html"><span class="related-link-tag">知识库词条</span><span>Shadowsocks、VLESS、Trojan 与 Hysteria2 协议对比</span></a>
+              </div>
+            </section>
+            <!-- INTERLINK-END -->
+          </article>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="../index.html">首页</a>
+            <a href="../about/index.html">关于本站</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../search/index.html">站内搜索</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

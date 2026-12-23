@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" fill="none">
+  <rect width="760" height="300" rx="14" fill="#F8FAFC"/>
+  <rect x="20" y="20" width="720" height="260" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="44" y="56" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700">客户端订阅导入与分流配置标准流程</text>
+  <g transform="translate(44, 88)">
+    <rect width="146" height="146" rx="10" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="18" y="34" fill="#0284C7" font-family="system-ui, sans-serif" font-size="13" font-weight="700">1. 复制订阅</text>
+    <text x="18" y="64" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">在面板获取对应</text>
+    <text x="18" y="86" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">客户端格式的</text>
+    <text x="18" y="108" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">订阅 URL</text>
+  </g>
+  <path d="M196 161H214" stroke="#94A3B8" stroke-width="2"/>
+  <g transform="translate(218, 88)">
+    <rect width="146" height="146" rx="10" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="18" y="34" fill="#0284C7" font-family="system-ui, sans-serif" font-size="13" font-weight="700">2. 拉取配置</text>
+    <text x="18" y="64" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">粘贴链接并更新</text>
+    <text x="18" y="86" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">确认节点列表与</text>
+    <text x="18" y="108" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">剩余流量显示</text>
+  </g>
+  <path d="M370 161H388" stroke="#94A3B8" stroke-width="2"/>
+  <g transform="translate(392, 88)">
+    <rect width="146" height="146" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="18" y="34" fill="#0F766E" font-family="system-ui, sans-serif" font-size="13" font-weight="700">3. 规则模式</text>
+    <text x="18" y="64" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">选择 Rule 模式</text>
+    <text x="18" y="86" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">国内网站直连</text>
+    <text x="18" y="108" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">海外流量走节点</text>
+  </g>
+  <path d="M544 161H562" stroke="#94A3B8" stroke-width="2"/>
+  <g transform="translate(566, 88)">
+    <rect width="146" height="146" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="18" y="34" fill="#0F4C81" font-family="system-ui, sans-serif" font-size="13" font-weight="700">4. 延迟测试</text>
+    <text x="18" y="64" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">开启系统代理</text>
+    <text x="18" y="86" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">优先选择低延迟</text>
+    <text x="18" y="108" fill="#334155" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">地区稳定节点</text>
+  </g>
+</svg>

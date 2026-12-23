@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <rect width="640" height="360" rx="16" fill="#EFF6FF"/>
+  <rect x="32" y="32" width="576" height="296" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+  <rect x="64" y="64" width="120" height="28" rx="14" fill="#DBEAFE"/>
+  <text x="86" y="83" fill="#1D4ED8" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600">机场推荐</text>
+  <text x="64" y="132" fill="#0F172A" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700">按使用场景筛选合适方案</text>
+  <rect x="64" y="164" width="156" height="120" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="82" y="198" fill="#0F4C81" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">高性价比入门</text>
+  <text x="82" y="226" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">月付低门槛</text>
+  <text x="82" y="250" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">日常查阅与学习</text>
+  <rect x="242" y="164" width="156" height="120" rx="10" fill="#F0F9FF" stroke="#7DD3FC"/>
+  <text x="260" y="198" fill="#0369A1" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">稳定办公专线</text>
+  <text x="260" y="226" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">晚高峰低抖动</text>
+  <text x="260" y="250" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">远程会议与开发</text>
+  <rect x="420" y="164" width="156" height="120" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="438" y="198" fill="#0F766E" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">流媒体与多端</text>
+  <text x="438" y="226" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">多地区解锁支持</text>
+  <text x="438" y="250" fill="#475569" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">家庭多设备共享</text>
+</svg>

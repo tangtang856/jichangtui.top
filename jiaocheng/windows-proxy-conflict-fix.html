@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Windows 代理端口占用与关闭软件后无法上网的修复步骤 | 机场节点知识库</title>
+  <meta name="description" content="快速排查系统代理残留、浏览器扩展冲突与本地端口被占用导致的断网故障。" />
+  <link rel="canonical" href="https://jichangtui.top/jiaocheng/windows-proxy-conflict-fix.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="机场节点知识库" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="Windows 代理端口占用与关闭软件后无法上网的修复步骤 | 机场节点知识库" />
+  <meta property="og:description" content="快速排查系统代理残留、浏览器扩展冲突与本地端口被占用导致的断网故障。" />
+  <meta property="og:url" content="https://jichangtui.top/jiaocheng/windows-proxy-conflict-fix.html" />
+  <meta property="og:image" content="https://jichangtui.top/images/og-jichangtui-cover.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Windows 代理端口占用与关闭软件后无法上网的修复步骤","description":"快速排查系统代理残留、浏览器扩展冲突与本地端口被占用导致的断网故障。","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"zh-CN","author":{"@type":"Organization","name":"机场节点知识库编辑组"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="../index.html">
+        <img src="../favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+      <a class="sidebar-search-link" href="../search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="../index.html"><span>首页概览</span></a></li>
+        <li><a href="../tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="../zhishiku/index.html"><span>知识库词条</span></a></li>
+        <li><a href="../jiaocheng/index.html" aria-current="page"><span>使用教程</span></a></li>
+        <li><a href="../blog/index.html"><span>博客文章</span></a></li>
+      </ul>
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="../about/index.html"><span>关于本站</span></a></li>
+        <li><a href="../contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="../privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="../sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">使用教程 · jichangtui.top</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="../tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="../paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+          <ol>
+            <li><a href="../index.html">首页</a></li>
+            <li><a href="index.html">使用教程</a></li>
+            <li><span aria-current="page">Windows 代理端口占用与关闭软件后无法</span></li>
+          </ol>
+        </nav>
+        
+        <div class="layout-with-sidebar">
+          <div>
+            <article class="article-shell">
+              <header class="article-header">
+                <div class="card-meta">
+                  <a class="badge badge-primary" href="index.html">使用教程</a>
+                  <span class="badge badge-amber">Windows</span>
+                  <span class="badge badge-neutral">难度：入门</span>
+                </div>
+                <h1>Windows 代理端口占用与关闭软件后无法上网的修复步骤</h1>
+                <p class="article-summary">快速排查系统代理残留、浏览器扩展冲突与本地端口被占用导致的断网故障。</p>
+                <div class="article-meta-bar">
+                  <span>适用平台：Windows</span>
+                  <span>预计耗时：约 5 分钟</span>
+                  <span>更新：<time datetime="2026-12-17">2026-12-17</time></span>
+                </div>
+              </header>
+
+              <div class="info-panel">
+                <h2>配置前准备</h2>
+                <dl class="kv-grid">
+                  <div><dt>适用平台</dt><dd>Windows</dd></div>
+                  <div><dt>操作难度</dt><dd>入门</dd></div>
+                  <div><dt>预计耗时</dt><dd>约 5 分钟</dd></div>
+                  <div><dt>配套方案</dt><dd><a href="../tuijian/index.html">16 家机场推荐</a></dd></div>
+                </dl>
+              </div>
+
+              <div class="prose">
+                <h2 id="step-0">前置检查清单</h2>
+                <ul>
+                  <li>已获取服务商面板提供的有效订阅链接（还没选定方案可先看 <a href="../paihang/index.html">机场排行总表</a>）。</li>
+                  <li>确认设备系统时间已开启“自动同步网络时间”，避免 TLS/VLESS 协议握手失败。</li>
+                  <li>关闭电脑或手机上其他正在运行的旧版代理软件或系统 VPN，防止端口与路由冲突。</li>
+                </ul>
+
+                <h2 id="step-1">第一步：准备客户端并导入订阅</h2>
+                <ol>
+                  <li>前往开源项目官方发布页下载对应 <strong>Windows</strong> 架构的最新稳定版本客户端并完成安装。</li>
+                  <li>打开客户端的配置/订阅管理页面，粘贴服务商提供的订阅 URL 并点击拉取更新。</li>
+                  <li>确认节点列表已正常加载，且面板显示的剩余流量与到期时间无误。</li>
+                </ol>
+
+                <h2 id="step-2">第二步：启用规则模式与核心参数</h2>
+                <ol>
+                  <li>在代理模式中选择 <strong>规则模式（Rule）</strong>，让国内常用网站与 App 直连、海外请求自动走节点。</li>
+                  <li>按本篇主题 <strong>Windows 代理端口占用与关闭软件后无法上网的修复步骤</strong> 的要求完成对应开关设置（例如系统代理、TUN 虚拟网卡、分应用代理或自定义分流规则）。</li>
+                  <li>在订阅属性中将自动更新间隔设为 24 小时，方便节点维护后自动同步。</li>
+                </ol>
+
+                <h2 id="step-3">第三步：延迟测速与连通验证</h2>
+                <ol>
+                  <li>点击节点分组的延迟测试图标，优先选用延迟较低（如 40ms–120ms）的香港、日本、新加坡或台湾节点。</li>
+                  <li>同时打开常用国内网站与目标海外站点，验证分流准确且无明显卡顿。</li>
+                </ol>
+
+                <h2 id="step-4">常见报错与排查建议</h2>
+                <p>如果遇到“拉取订阅失败”“全部节点超时”或特定应用无法走代理，请优先核对客户端内核是否支持 VLESS / Hysteria2 等新协议（详见 <a href="../zhishiku/mainstream-protocols-comparison.html">主流传输协议对比</a>），并对照 <a href="../zhishiku/subscription-update-failed-troubleshooting.html">订阅更新失败与节点超时排查清单</a> 逐项排查。</p>
+              </div>
+
+              
+
+<!-- INTERLINK-START -->
+            <nav class="pager-cards" aria-label="上下篇连续阅读">
+              <a class="pager-card is-prev" href="windows-terminal-git-proxy.html">
+                <span class="pager-card-label">← 上一篇</span>
+                <span class="pager-card-title">Windows PowerShell、CMD 与 Git 命令行代理配置方法</span>
+              </a>
+              <a class="pager-card is-next" href="macos-clash-verge-rev-install.html">
+                <span class="pager-card-label">下一篇 →</span>
+                <span class="pager-card-title">macOS（Apple Silicon / Intel）安装 Clash Verge Rev 与权限设置</span>
+              </a>
+            </nav>
+
+            <section class="related-hub" aria-label="站内延伸阅读与热门内链">
+              <h2 class="related-hub-title">相关推荐与站内延伸阅读</h2>
+              <div class="related-hub-grid">
+                <a class="related-link-item" href="../ceping/firefly-review.html"><span class="related-link-tag">品牌测评</span><span>#8 萤火虫 Firefly（¥8/月 · 60GB）</span></a>
+                <a class="related-link-item" href="../paihang/index.html"><span class="related-link-tag">机场排行</span><span>2026 全部 16 家机场横向排行对比表</span></a>
+                <a class="related-link-item" href="../zhishiku/subscription-update-failed-troubleshooting.html"><span class="related-link-tag">知识库</span><span>订阅链接无法更新与节点超时排查清单</span></a>
+                <a class="related-link-item" href="../blog/bgp-multi-line-entry-explained.html"><span class="related-link-tag">博客延伸</span><span>什么是国内 BGP 多线入口？它如何提升三网接入体验</span></a>
+              </div>
+            </section>
+            <!-- INTERLINK-END -->
+          </article>
+          </div>
+
+          <aside class="sidebar-stack sidebar-sticky">
+            <div class="sidebar-box">
+              <h2>教程步骤</h2>
+              <ul class="toc-list">
+                <li><a href="#step-0">前置检查清单</a></li>
+                <li><a href="#step-1">第一步：导入订阅</a></li>
+                <li><a href="#step-2">第二步：启用规则模式</a></li>
+                <li><a href="#step-3">第三步：测速与验证</a></li>
+                <li><a href="#step-4">常见报错排查</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>延伸阅读</h3>
+              <ul class="toc-list">
+                <li><a href="index.html">全部 30 篇使用教程</a></li>
+                <li><a href="../zhishiku/what-is-airport-node-and-subscription.html">新手基础术语汇总</a></li>
+                <li><a href="../paihang/index.html">16 家机场排行总表</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="../index.html">首页</a>
+            <a href="../about/index.html">关于本站</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../search/index.html">站内搜索</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

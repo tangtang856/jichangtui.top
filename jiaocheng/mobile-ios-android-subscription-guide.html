@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>iOS / Android 移动端客户端订阅导入与分流教程 | 机场节点知识库</title>
+  <meta name="description" content="介绍手机端导入节点订阅、开启自动分流规则、降低后台耗电以及在 Wi-Fi 与蜂窝网络间平滑切换的实用设置。" />
+  <link rel="canonical" href="https://jichangtui.top/jiaocheng/mobile-ios-android-subscription-guide.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="app-sidebar" class="app-sidebar" aria-label="侧边主导航">
+      <a class="sidebar-brand" href="../index.html">
+        <img src="../favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>
+          <span class="sidebar-brand-title">机场节点知识库</span>
+          <span class="sidebar-brand-domain">jichangtui.top</span>
+        </span>
+      </a>
+
+      <a class="sidebar-search-link" href="../search/index.html">
+        <span>⌕ 站内快速检索...</span>
+        <span style="font-family:var(--font-mono);font-size:0.74rem;">搜</span>
+      </a>
+
+      <p class="sidebar-group-label">核心推荐与对比</p>
+      <ul class="sidebar-nav">
+        <li><a href="../index.html"><span>首页概览</span></a></li>
+        <li><a href="../tuijian/index.html"><span>机场推荐</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">文档与教程</p>
+      <ul class="sidebar-nav">
+        <li><a href="../zhishiku/index.html"><span>知识库词条</span></a></li>
+        <li><a href="../jiaocheng/index.html" aria-current="page"><span>使用教程</span></a></li>
+        <li><a href="../blog/index.html"><span>博客文章</span></a></li>
+      </ul>
+
+      <p class="sidebar-group-label">关于与说明</p>
+      <ul class="sidebar-nav">
+        <li><a href="../about/index.html"><span>关于本站</span></a></li>
+        <li><a href="../contact/index.html"><span>联系我们</span></a></li>
+        <li><a href="../privacy/index.html"><span>隐私说明</span></a></li>
+      </ul>
+
+      <div class="sidebar-foot">
+        <p style="margin:0 0 0.35rem;">纯静态 · 秒开 · 离线可读</p>
+        <a href="../sitemap.xml">XML 站点地图</a>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="drawer-toggle" class="drawer-toggle" aria-expanded="false" aria-controls="app-sidebar">☰ 导航</button>
+          <span style="font-size:0.86rem;color:var(--text-muted);">使用教程 · jichangtui.top</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-pill" href="../tuijian/index.html">机场推荐</a>
+          <a class="topbar-pill" href="../paihang/index.html">排行对比</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-wrap">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="index.html">使用教程</a></li>
+          <li><span aria-current="page">移动端订阅配置指南</span></li>
+        </ol>
+      </nav>
+
+      <article class="article-shell">
+        <header class="article-header">
+          <div class="card-meta"><a class="badge badge-primary" href="index.html">使用教程</a><span class="badge badge-neutral">移动端教程</span></div>
+          <h1>移动端（iOS / Android）订阅配置与省电分流设置说明</h1>
+          <p class="article-summary">介绍手机端导入节点订阅、开启自动分流规则、降低后台耗电以及在 Wi-Fi 与蜂窝网络间平滑切换的实用设置。</p>
+          <div class="article-meta-bar">
+            <span>发布：<time datetime="2026-11-24">2026-11-24</time></span>
+            <span>更新：<time datetime="2026-12-19">2026-12-19</time></span>
+          </div>
+        </header>
+
+        <div class="prose">
+          <h2>一、iOS 端通用步骤</h2>
+          <ol>
+            <li>在客户端主界面点击添加按钮，选择 <strong>类型：Subscribe（订阅）</strong>，粘贴订阅 URL 并保存。</li>
+            <li>将全局路由设为 <strong>配置（Config）</strong> 或 <strong>代理规则（Rule）</strong>，确保国内应用直连。</li>
+            <li>首次开启开关时允许系统添加 VPN 描述文件，随后选择低延迟节点即可。</li>
+          </ol>
+
+          <h2>二、Android 端通用步骤</h2>
+          <ol>
+            <li>在配置页面选择 <strong>从 URL 导入</strong>，设置 24 小时自动更新间隔。</li>
+            <li>启用配置并切换至 <strong>规则模式</strong>，在系统电池优化中将客户端设为“无限制”防止锁屏断连。</li>
+          </ol>
+
+          <h2>三、省电与稳定性技巧</h2>
+          <ul>
+            <li>避免开启过高频率的后台自动测速，减少电量消耗。</li>
+            <li>在移动蜂窝网络下若 UDP 协议偶有断流，可切换至 Shadowsocks 或 Trojan 节点（详见 <a href="../zhishiku/mainstream-protocols-comparison.html">主流传输协议对比</a>）。</li>
+          </ul>
+          <p>桌面端配置请参见 <a href="clash-mihomo-windows-macos-setup.html">Windows / macOS 客户端入门教程</a>。</p>
+        </div>
+      
+
+<!-- INTERLINK-START -->
+            <nav class="pager-cards" aria-label="上下篇连续阅读">
+              <a class="pager-card is-prev" href="clash-mihomo-windows-macos-setup.html">
+                <span class="pager-card-label">← 上一篇</span>
+                <span class="pager-card-title">Windows / macOS 客户端导入订阅与规则分流入门教程</span>
+              </a>
+              <a class="pager-card is-next" href="windows-clash-verge-rev-guide.html">
+                <span class="pager-card-label">下一篇 →</span>
+                <span class="pager-card-title">Windows 安装与配置 Clash Verge Rev 完整图文步骤</span>
+              </a>
+            </nav>
+
+            <section class="related-hub" aria-label="站内延伸阅读与热门内链">
+              <h2 class="related-hub-title">相关推荐与站内延伸阅读</h2>
+              <div class="related-hub-grid">
+                <a class="related-link-item" href="../ceping/muguang-review.html"><span class="related-link-tag">品牌测评</span><span>#2 暮光网络（¥20/月 · 120GB）</span></a>
+                <a class="related-link-item" href="../paihang/index.html"><span class="related-link-tag">机场排行</span><span>2026 全部 16 家机场横向排行对比表</span></a>
+                <a class="related-link-item" href="../zhishiku/direct-relay-iplc-iepl-differences.html"><span class="related-link-tag">知识库</span><span>直连、公网中转与 IPLC/IEPL 专线有什么区别？</span></a>
+                <a class="related-link-item" href="../blog/budget-30-yuan-premium-guide.html"><span class="related-link-tag">博客延伸</span><span>25–30 元高稳定专线方案怎么看？高频办公选型参考</span></a>
+              </div>
+            </section>
+            <!-- INTERLINK-END -->
+          </article>
+      </main>
+
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <span>© 2026 机场节点知识库 (jichangtui.top) · 仅供网络技术学习与方案参考</span>
+          <nav class="app-footer-links" aria-label="页脚链接">
+            <a href="../index.html">首页</a>
+            <a href="../about/index.html">关于本站</a>
+            <a href="../contact/index.html">联系我们</a>
+            <a href="../privacy/index.html">隐私说明</a>
+            <a href="../search/index.html">站内搜索</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../js/site.js" defer></script>
+</body>
+</html>
